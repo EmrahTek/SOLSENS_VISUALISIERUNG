@@ -48,3 +48,8 @@ dist/
 *.pdf
 *.npz
 *.json
+
+
+# Test- und Entwicklungsdaten
+.pytest_cache/
+.ruff_cache/
