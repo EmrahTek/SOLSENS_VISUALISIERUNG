@@ -20,6 +20,8 @@ ch16 = NW90
 die Irradianz: 
 E = ch × 15,625 µV / 10 Ω / 25,2 mA × 1000 W/m²  =  ch × 0,0620 W/m²
 
+https://studyflix.de/statistik/deskriptive-statistik-1052
+
 https://matplotlib.org/stable/gallery/index.html
 
 https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.get_total_irradiance.html
