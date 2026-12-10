@@ -24,6 +24,10 @@ https://studyflix.de/statistik/deskriptive-statistik-1052
 
 https://matplotlib.org/stable/gallery/index.html
 
+https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.aoi.html
+
+https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.solarposition.spa_python.html
+
 https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.get_total_irradiance.html
 
 
