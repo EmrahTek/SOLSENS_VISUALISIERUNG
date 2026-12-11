@@ -12,6 +12,7 @@ __pycache__/
 *.tif
 *.csv
 *.ipynb
+*.html
 
 
 # IDE ve sistem dosyaları
